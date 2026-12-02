@@ -1,13 +1,79 @@
-﻿# Windows
+# ===== 操作系统 =====
 Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+.DS_Store
+._*
+*.lnk
 
-# 编辑器
+# ===== 编辑器 / IDE =====
 .vs/
-.vscode/
 .idea/
+*.iml
+*.suo
+*.user
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
 
-# 日志与临时文件
+# ===== 日志与临时文件 =====
 *.log
 *.tmp
+*.temp
+*.bak
+*.cache
+.cache/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ===== Node.js =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+coverage/
+.next/
+.nuxt/
+
+# ===== Java / Maven / Gradle =====
+target/
+*.class
+.gradle/
+out/
+
+# ===== C / C++ =====
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.out
+*.dSYM/
+
+# ===== 构建产物 =====
+build/
+dist/
+
+# ===== 敏感信息（切勿提交） =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.json
